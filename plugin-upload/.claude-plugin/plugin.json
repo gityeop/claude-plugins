@@ -1,0 +1,10 @@
+{
+  "name": "plugin-upload",
+  "displayName": "Plugin upload",
+  "version": "0.1.0",
+  "description": "Package a Claude plugin and upload it to your claude.ai account so it syncs to claude.ai, local Claude Code and cloud sessions.",
+  "author": { "name": "gityeop" },
+  "repository": "https://github.com/gityeop/claude-plugins",
+  "license": "MIT",
+  "keywords": ["plugin", "upload", "claude.ai", "sync", "packaging"]
+}

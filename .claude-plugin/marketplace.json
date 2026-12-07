@@ -11,6 +11,11 @@
       "name": "release-notes",
       "source": "./release-notes",
       "description": "Write release notes people actually read: benefit-first, grouped by what users do, scannable in 30 seconds."
+    },
+    {
+      "name": "plugin-upload",
+      "source": "./plugin-upload",
+      "description": "Package a Claude plugin and upload it to your claude.ai account so it syncs to claude.ai, local Claude Code and cloud sessions."
     }
   ]
 }
