@@ -24,7 +24,7 @@ bash plugin-upload/skills/plugin-upload/scripts/package.sh <plugin-dir>
 /plugin install release-notes@gityeop-plugins
 ```
 
-Or add to `~/.claude/settings.json` so every session (local and cloud) gets it:
+Or add to `~/.claude/settings.json` (this machine only; cloud sessions need the account upload above):
 
 ```json
 {
