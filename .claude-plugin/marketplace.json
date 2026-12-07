@@ -1,0 +1,16 @@
+{
+  "name": "gityeop-plugins",
+  "owner": {
+    "name": "gityeop"
+  },
+  "metadata": {
+    "description": "gityeop's personal Claude Code plugins"
+  },
+  "plugins": [
+    {
+      "name": "release-notes",
+      "source": "./release-notes",
+      "description": "Write release notes people actually read: benefit-first, grouped by what users do, scannable in 30 seconds."
+    }
+  ]
+}

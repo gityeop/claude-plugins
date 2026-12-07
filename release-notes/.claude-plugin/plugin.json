@@ -1,0 +1,9 @@
+{
+  "name": "release-notes",
+  "version": "0.1.0",
+  "description": "Write release notes people actually read: benefit-first, grouped by what users do, scannable in 30 seconds.",
+  "author": { "name": "gityeop" },
+  "repository": "https://github.com/gityeop/claude-plugins",
+  "license": "MIT",
+  "keywords": ["release-notes", "changelog", "what's new", "writing"]
+}
