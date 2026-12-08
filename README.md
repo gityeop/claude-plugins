@@ -8,6 +8,7 @@ Personal Claude Code plugin marketplace.
 |---|---|
 | `release-notes` | Writes release notes people actually read: benefit-first, grouped by what users do, scannable in 30 seconds. |
 | `plugin-upload` | Packages a plugin and walks it through uploading to your claude.ai account, then verifies it synced. |
+| `socratic-tutor` | Strict Socratic tutoring ("teach me X"): diagnostic, skill map, one question at a time, spaced review. Unmodified copy of [Jane Street's skill](https://github.com/janestreet/agent_skills) (MIT). |
 
 ## Install everywhere (recommended)
 
