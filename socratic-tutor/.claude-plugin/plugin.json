@@ -1,0 +1,18 @@
+{
+  "name": "socratic-tutor",
+  "displayName": "Socratic tutor",
+  "version": "0.1.0",
+  "description": "Strict Socratic tutor from Jane Street: diagnostic placement, a skill map with levels 0-5, one question at a time, spaced review, and a final assessment.",
+  "author": {
+    "name": "Jane Street"
+  },
+  "homepage": "https://github.com/janestreet/agent_skills",
+  "repository": "https://github.com/gityeop/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "tutor",
+    "socratic",
+    "learning",
+    "quiz"
+  ]
+}

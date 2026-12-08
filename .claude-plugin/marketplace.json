@@ -16,6 +16,11 @@
       "name": "plugin-upload",
       "source": "./plugin-upload",
       "description": "Package a Claude plugin and upload it to your claude.ai account so it syncs to claude.ai, local Claude Code and cloud sessions."
+    },
+    {
+      "name": "socratic-tutor",
+      "source": "./socratic-tutor",
+      "description": "Strict Socratic tutor from Jane Street: diagnostic placement, a skill map with levels 0-5, one question at a time, spaced review, and a final assessment."
     }
   ]
 }
